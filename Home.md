@@ -1,2 +1,1 @@
-Welcome to the OOSAD2 wiki!
-Syllabus
+Object-Oriented Analysis and Design 2. Syllabus
